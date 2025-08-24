@@ -3,7 +3,7 @@
 
 - [Tabela Code Systems Cadastrais](https://docs.google.com/spreadsheets/d/1I992Kx5gpD8Z4bzygCvB4xVPNOSO9w_BhW4ZwdsqS94/edit?usp=sharing)
 
-- [Code Systems Diagnósticos e Terapêuticos](url)(https://docs.google.com/spreadsheets/d/1OgqgNQflrR5XmKNs2SvNBi5aG1qRT79xbjlcTy9-fjE/edit?usp=sharing)
+- [Code Systems Diagnósticos e Terapêuticos](https://docs.google.com/spreadsheets/d/1OgqgNQflrR5XmKNs2SvNBi5aG1qRT79xbjlcTy9-fjE/edit?usp=sharing)
 CID-10, vacinas, exames laboratoriais, exames de imagem, medicamentos (princípios ativos de medicamentos regulados pela ANVISA), CIAP2, CIAP3, CIAP2-CID, CIAP2-CIAP3
 - [Code System Procedimentos SUS](https://docs.google.com/spreadsheets/d/1m3Tdvl14WmVaMMcybeFEWZziF3_d-NzIsl2tAoVkb10/edit?usp=sharing)
  Tipos de procedimentos, Atendimento-Modalidade, Atendimento-Caráter, Atendimento-Desfecho,Estabelecimento-leito, Relação Procedimento - Especialidade, Relação TUSS - CID
